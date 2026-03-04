@@ -1,0 +1,10 @@
+[
+  {
+    "contains": ["lottery", "prize", "bank details"],
+    "response": "Spam. Reason: lottery scam requesting money and bank details."
+  },
+  {
+    "contains": ["question", "schedule a call", "consulting services"],
+    "response": "Legitimate. Category: inquiry."
+  }
+]

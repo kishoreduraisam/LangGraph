@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-first-graph"
+version = "0.1.0"
+description = "LangGraph first graph email triage example"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph",
+  "langchain-openai",
+  "langchain-core",
+]
+
+[project.scripts]
+langgraph-first-graph = "langgraph_first_graph.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+langgraph_first_graph = ["mock_responses.json"]
